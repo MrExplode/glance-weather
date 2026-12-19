@@ -4,7 +4,7 @@ plugins {
     application
     id("io.freefair.lombok") version "9.8.3"
     id("gg.jte.gradle") version "3.2.5"
-    id("org.graalvm.buildtools.native") version "1.1.20"
+    id("org.graalvm.buildtools.native") version "1.1.21"
 }
 
 group = "me.sunstorm"
